@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Tiny Cat Café :3</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+<!-- PIXEL GLITTER -->
+<div
+    id="pixelGlitterLayer"
+    class="pixel-glitter-layer"
+></div>
+
+
+<div class="game-wrapper">
+
+    <header class="main-header">
+
+        <div class="brand">
+
+            <div class="logo-cup">
+
+                <div class="logo-steam steam-one"></div>
+                <div class="logo-steam steam-two"></div>
+
+                <div class="logo-cup-body"></div>
+                <div class="logo-handle"></div>
+
+            </div>
+
+            <div>
+
+                <h1>
+                    Tiny Cat Café :3
+                </h1>
+
+                <p>
+                    Pixel café management game
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="header-right">
+
+            <div class="stats">
+
+                <div class="stat">
+
+                    <small>
+                        COINS
+                    </small>
+
+                    <strong id="coins">
+                        100
+                    </strong>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <small>
+                        LEVEL
+                    </small>
+
+                    <strong id="level">
+                        1
+                    </strong>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <small>
+                        COMBO
+                    </small>
+
+                    <strong id="combo">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="stat heart-stat">
+
+                    <small>
+                        HEARTS
+                    </small>
+
+                    <strong id="hearts">
+                        ♥ ♥ ♥
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <button
+                id="musicButton"
+                class="music-button"
+            >
+                ♪ MUSIC OFF
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <section class="reputation-panel">
+
+        <div class="reputation-header">
+
+            <span>
+                CAFÉ REPUTATION
+            </span>
+
+            <span id="xpText">
+                0 / 100 XP
+            </span>
+
+        </div>
+
+
+        <div class="bar-frame">
+
+            <div
+                id="xpFill"
+                class="xp-fill"
+            ></div>
+
+        </div>
+
+    </section>
+
+
+    <section class="day-bar">
+
+        <div>
+
+            <span class="tiny-label">
+                CURRENT SHIFT
+            </span>
+
+            <strong>
+                DAY
+                <span id="dayNumber">
+                    1
+                </span>
+            </strong>
+
+        </div>
+
+
+        <div>
+
+            <span class="tiny-label">
+                CUSTOMERS
+            </span>
+
+            <strong>
+
+                <span id="shiftProgress">
+                    0
+                </span>
+
+                /
+
+                <span id="shiftGoal">
+                    8
+                </span>
+
+            </strong>
+
+        </div>
+
+
+        <div>
+
+            <span class="tiny-label">
+                ANOMALY RISK
+            </span>
+
+            <strong id="anomalyRisk">
+                10%
+            </strong>
+
+        </div>
+
+    </section>
+
+
+    <nav class="navigation">
+
+        <button
+            id="cafeTab"
+            class="nav-button active"
+        >
+            CAFÉ
+        </button>
+
+
+        <button
+            id="shopTab"
+            class="nav-button"
+        >
+            SHOP
+        </button>
+
+    </nav>
+
+
+    <section
+        id="cafeScreen"
+        class="screen active-screen"
+    >
+
+        <div class="game-layout">
+
+            <section
+                id="cafeScene"
+                class="cafe-scene day-mode"
+            >
+
+                <div class="window">
+
+                    <div class="sky">
+
+                        <div class="sun"></div>
+                        <div class="moon"></div>
+
+                        <span class="star star1"></span>
+                        <span class="star star2"></span>
+                        <span class="star star3"></span>
+                        <span class="star star4"></span>
+                        <span class="star star5"></span>
+
+                        <div class="cloud cloud1"></div>
+                        <div class="cloud cloud2"></div>
+
+                        <div class="mountain mountain1"></div>
+                        <div class="mountain mountain2"></div>
+                        <div class="mountain mountain3"></div>
+
+                    </div>
+
+                    <div class="window-divider vertical"></div>
+                    <div class="window-divider horizontal"></div>
+
+                </div>
+
+
+                <div class="wall-sign">
+
+                    TINY
+                    <br>
+                    CAT
+                    <br>
+                    CAFÉ
+
+                </div>
+
+
+                <div class="wall-shelf">
+
+                    <div class="small-plant">
+
+                        <div class="small-leaf sl1"></div>
+                        <div class="small-leaf sl2"></div>
+                        <div class="small-pot"></div>
+
+                    </div>
+
+                    <div class="jar"></div>
+
+                    <div class="shelf-cup"></div>
+
+                    <div class="small-plant">
+
+                        <div class="small-leaf sl1"></div>
+                        <div class="small-leaf sl2"></div>
+                        <div class="small-pot"></div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="fairy-lights">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+
+                <div class="big-plant plant-left">
+
+                    <div class="plant-leaf pl1"></div>
+                    <div class="plant-leaf pl2"></div>
+                    <div class="plant-leaf pl3"></div>
+
+                    <div class="large-pot"></div>
+
+                </div>
+
+
+                <div class="big-plant plant-right">
+
+                    <div class="plant-leaf pl1"></div>
+                    <div class="plant-leaf pl2"></div>
+                    <div class="plant-leaf pl3"></div>
+
+                    <div class="large-pot"></div>
+
+                </div>
+
+
+                <div class="cafe-table">
+
+                    <div class="table-top"></div>
+                    <div class="table-leg"></div>
+
+                    <div class="chair chair-a"></div>
+                    <div class="chair chair-b"></div>
+
+                </div>
+
+
+                <div class="queue-box">
+
+                    <span>
+                        NEXT
+                    </span>
+
+                    <div
+                        id="queueContainer"
+                        class="queue-container"
+                    ></div>
+
+                </div>
+
+
+                <div class="customer-stage">
+
+                    <div
+                        id="customer"
+                        class="customer"
+                    >
+
+                        <div
+                            id="pixelCat"
+                            class="pixel-cat cat-orange"
+                        >
+
+                            <div class="cat-shadow"></div>
+
+                            <div class="tail"></div>
+
+                            <div class="cat-body"></div>
+
+
+                            <div class="cat-head">
+
+                                <div class="ear ear-left"></div>
+                                <div class="ear ear-right"></div>
+
+                                <div class="inner-ear inner-left"></div>
+                                <div class="inner-ear inner-right"></div>
+
+                                <div class="mark mark-a"></div>
+                                <div class="mark mark-b"></div>
+
+                                <div class="eye eye-left"></div>
+                                <div class="eye eye-right"></div>
+
+                                <div class="anomaly-eye anomaly-eye1"></div>
+                                <div class="anomaly-eye anomaly-eye2"></div>
+
+                                <div class="nose"></div>
+                                <div class="mouth"></div>
+
+                                <div class="whisker whisker-l1"></div>
+                                <div class="whisker whisker-l2"></div>
+
+                                <div class="whisker whisker-r1"></div>
+                                <div class="whisker whisker-r2"></div>
+
+                            </div>
+
+
+                            <div class="leg leg-left"></div>
+                            <div class="leg leg-right"></div>
+
+                        </div>
+
+
+                        <div
+                            id="catName"
+                            class="cat-name"
+                        >
+                            Mochi
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="coffeeMachine"
+                    class="coffee-machine"
+                >
+
+                    <div class="machine-top"></div>
+
+                    <div class="machine-display"></div>
+
+                    <div class="machine-button mb1"></div>
+                    <div class="machine-button mb2"></div>
+
+                    <div class="spout"></div>
+
+                    <div class="machine-cup">
+
+                        <div class="machine-liquid"></div>
+
+                    </div>
+
+                    <div class="machine-steam ms1"></div>
+                    <div class="machine-steam ms2"></div>
+
+                    <div class="machine-base"></div>
+
+                </div>
+
+
+                <div class="counter">
+
+                    <div class="counter-top"></div>
+
+                    <div class="counter-front">
+
+                        <div class="counter-sign">
+                            TC
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="orderBox"
+                    class="order-box"
+                >
+
+                    <div class="order-header">
+
+                        <span>
+                            CURRENT ORDER
+                        </span>
+
+                        <span id="difficulty">
+                            EASY
+                        </span>
+
+                    </div>
+
+
+                    <p id="orderText">
+                        I'd like a Latte, please.
+                    </p>
+
+                </div>
+
+
+                <div class="timer-panel">
+
+                    <div class="timer-header">
+
+                        <span>
+                            TIME
+                        </span>
+
+                        <strong>
+
+                            <span id="timerText">
+                                25
+                            </span>s
+
+                        </strong>
+
+                    </div>
+
+
+                    <div class="bar-frame">
+
+                        <div
+                            id="timerFill"
+                            class="timer-fill"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <section class="barista-station">
+
+                <div class="station-title">
+
+                    <div>
+
+                        <span class="tiny-label">
+                            BARISTA STATION
+                        </span>
+
+                        <h2>
+                            Prepare Order
+                        </h2>
+
+                    </div>
+
+
+                    <span
+                        id="timeOfDay"
+                        class="time-badge"
+                    >
+                        DAY
+                    </span>
+
+                </div>
+
+
+                <div class="category-tabs">
+
+                    <button
+                        class="category-button active"
+                        data-category="coffee"
+                    >
+                        COFFEE
+                    </button>
+
+
+                    <button
+                        class="category-button"
+                        data-category="tea"
+                    >
+                        TEA
+                    </button>
+
+
+                    <button
+                        class="category-button"
+                        data-category="dessert"
+                    >
+                        TREATS
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="menuButtons"
+                    class="menu-grid"
+                ></div>
+
+
+                <div class="preparation">
+
+                    <div class="prep-header">
+
+                        <span>
+                            PREPARATION
+                        </span>
+
+                        <span id="preparationText">
+                            READY
+                        </span>
+
+                    </div>
+
+
+                    <div class="prep-track">
+
+                        <div
+                            id="prepFill"
+                            class="prep-fill"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="tray-panel">
+
+                    <div class="tray-header">
+
+                        <span>
+                            SERVING TRAY
+                        </span>
+
+                        <span id="trayCount">
+                            0 / 4
+                        </span>
+
+                    </div>
+
+
+                    <div
+                        id="trayItems"
+                        class="tray"
+                    >
+
+                        <span class="empty-tray">
+                            Tray is empty
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="main-actions">
+
+                    <button
+                        id="clearButton"
+                        class="clear-button"
+                    >
+                        CLEAR
+                    </button>
+
+
+                    <button
+                        id="serveButton"
+                        class="serve-button"
+                    >
+                        SERVE ORDER
+                    </button>
+
+                </div>
+
+
+                <button
+                    id="anomalyButton"
+                    class="anomaly-button"
+                >
+                    REPORT ANOMALY
+                </button>
+
+
+                <div
+                    id="message"
+                    class="message"
+                ></div>
+
+            </section>
+
+        </div>
+
+    </section>
+
+
+    <section
+        id="shopScreen"
+        class="screen"
+    >
+
+        <div class="shop-header">
+
+            <div>
+
+                <span class="tiny-label">
+                    CAFÉ MANAGEMENT
+                </span>
+
+                <h2>
+                    Café Shop
+                </h2>
+
+                <p>
+                    Improve your equipment,
+                    decorate the café and unlock expansions.
+                </p>
+
+            </div>
+
+
+            <div class="wallet">
+
+                <small>
+                    AVAILABLE
+                </small>
+
+                <strong>
+
+                    <span id="shopCoins">
+                        100
+                    </span>
+
+                    COINS
+
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="shop-tabs">
+
+            <button
+                class="shop-category active"
+                data-shop-category="equipment"
+            >
+                EQUIPMENT
+            </button>
+
+
+            <button
+                class="shop-category"
+                data-shop-category="decor"
+            >
+                DECORATIONS
+            </button>
+
+
+            <button
+                class="shop-category"
+                data-shop-category="expansion"
+            >
+                EXPANSIONS
+            </button>
+
+        </div>
+
+
+        <div
+            id="upgradeContainer"
+            class="upgrade-grid"
+        ></div>
+
+    </section>
+
+
+    <footer>
+
+        <span>
+            TINY CAT CAFÉ
+        </span>
+
+        <span>
+            SAVE: AUTOMATIC
+        </span>
+
+        <button
+            id="resetButton"
+            class="reset-button"
+        >
+            RESET SAVE
+        </button>
+
+    </footer>
+
+</div>
+
+
+<div
+    id="levelModal"
+    class="modal"
+>
+
+    <div class="modal-card">
+
+        <div class="large-star">
+            ★
+        </div>
+
+        <span class="tiny-label">
+            CAFÉ REPUTATION
+        </span>
+
+        <h2>
+            LEVEL UP
+        </h2>
+
+        <p id="levelModalText"></p>
+
+        <button id="closeLevelModal">
+            CONTINUE
+        </button>
+
+    </div>
+
+</div>
+
+
+<div
+    id="dayCompleteModal"
+    class="modal"
+>
+
+    <div class="modal-card results-card">
+
+        <span class="tiny-label">
+            SHIFT RESULTS
+        </span>
+
+        <h2>
+            DAY COMPLETE
+        </h2>
+
+
+        <div class="results-grid">
+
+            <div class="result">
+
+                <small>
+                    CUSTOMERS
+                </small>
+
+                <strong id="resultCustomers">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="result">
+
+                <small>
+                    PERFECT ORDERS
+                </small>
+
+                <strong id="resultPerfect">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="result">
+
+                <small>
+                    ANOMALIES
+                </small>
+
+                <strong id="resultAnomalies">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="result">
+
+                <small>
+                    BEST COMBO
+                </small>
+
+                <strong id="resultCombo">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="result">
+
+                <small>
+                    COINS EARNED
+                </small>
+
+                <strong id="resultCoins">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="result">
+
+                <small>
+                    HEARTS LEFT
+                </small>
+
+                <strong id="resultHearts">
+                    3
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="day-bonus">
+
+            SHIFT BONUS
+
+            <strong id="resultBonus">
+                +0 COINS
+            </strong>
+
+        </div>
+
+
+        <button id="nextDayButton">
+            START NEXT DAY
+        </button>
+
+    </div>
+
+</div>
+
+
+<div
+    id="gameOverModal"
+    class="modal danger-modal"
+>
+
+    <div class="modal-card">
+
+        <div class="warning-symbol">
+            !
+        </div>
+
+        <span class="tiny-label">
+            SHIFT FAILED
+        </span>
+
+        <h2>
+            NO HEARTS LEFT
+        </h2>
+
+        <p>
+            The café lost all three hearts.
+            This day will restart.
+        </p>
+
+        <button id="retryDayButton">
+            RETRY DAY
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
