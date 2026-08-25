@@ -6,7 +6,8 @@ The game runs directly in the browser and is available through **GitHub Pages**.
 
 ## 🎮 Play the Game
 
-👉 **Live Demo:** [PLAY THE GAME HERE]()
+👉 **Live Demo:** [PLAY THE GAME HERE]
+(https://nhypen.github.io/Tiny_Cat_Cafe-/)
 
 No installation is required — just open the link and start playing!
 
