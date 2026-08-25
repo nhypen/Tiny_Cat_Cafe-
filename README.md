@@ -98,24 +98,6 @@ Tiny Cat Café was created as a web development project to practice:
 * Building interactive browser experiences
 * Deploying a web project with GitHub Pages
 
-## 🔮 Possible Future Improvements
-
-Possible future updates may include:
-
-* More cat characters
-* More anomaly cat types
-* New drinks and food
-* Additional café upgrades
-* More days and difficulty levels
-* New sound effects and music
-* Achievements
-* High-score system
-* More animations and visual effects
-
-## 📸 Screenshots
-
-Screenshots or gameplay previews can be added here in the future.
-
 ## 👩‍💻 Author
 nhypen
 
